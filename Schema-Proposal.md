@@ -12,8 +12,7 @@ So at least from the Confluent side of things we have a few things we need to ma
 *Membership*
 - Level (name and ID of the membership)
 - Duration (length of the membership, in days)
-  - Nominal; Confluent calculates their memberships by ending it on the same day in the next month (ex: Feb 7th -> March 7th)
-    - If FUSE does it the same way, then we can just drop the pretense of needing configuration options for supporting day-fixed durations
+  - Nominal; Confluent calculates their memberships by ending it on the same day in the next month (ex: Feb 7th -> March 7th) so we could just drop this...
 - Short description of membership and features
   - Could be displayed on the POS as a reminder? If there's no real use for it, then this could get dropped
 
